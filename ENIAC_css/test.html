@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title></title>
+</head>
+
+<body>
+
+<h2>Моей любимой Лапочке🌹🌹🌹</h2>
+<p1>Хочу поздравить тебя с нешей осбенной датой и 8 марта,а эти дни я в очередной раз убеждаюсь что ты самая любимая и ценная девочка для меня,я люблю тебя и хочу говорить эти слова не только в праздники а каждый день,хочу чтобы ты чустововала эти слова моими поступками,хочу подрить тебе весть мир но даже этого будет мало.То необычайное тепло,ласку и заботу которую ты даришь мне никто и никогда не сможет подарить,ты единнственная для меня, и в качестве поздравления хочу подарить тебe этот сайтик;)
+
+
+PS(напиши мне потом чтобы получить сюрпиз)</p1>
+<form>
+
+<p>1.Насколько сильно я тебя люблю?)</p>
+<label><input type="radio" name="q1" value="0">Сильно)</label><br>
+<label><input type="radio" name="q1" value="1">ОБОЖААААЮ!!!</label><br>
+<label><input type="radio" name="q1" value="0">Не очень -_-</label><br>
+
+<p>2.Какого числа мы начали встречаться?)</p>
+<label><input type="radio" name="q2" value="1"> 7 июня</label><br>
+<label><input type="radio" name="q2" value="0">18 июня</label><br>
+<label><input type="radio" name="q2" value="0">13 июня</label><br>
+
+<p>3.Какого числа мы поцеловались?)</p>
+<label><input type="radio" name="q3" value="1">С 13 на 14 июня</label><br>
+<label><input type="radio" name="q3" value="0">Я была пьяная,не помню</label><br>
+<label><input type="radio" name="q3" value="1">ТУХЛЮ ПОРВАУВ!!!</label><br><br>
+
+<p>4.Кто любит больше?))</p>
+<label><input type="radio" name="q4" value="0">Я</label><br>
+<label><input type="radio" name="q4" value="0">ТЫ</label><br>
+<label><input type="radio" name="q4" value="1">Поравну)</label><br><br>
+<button type="button" onclick="checkTest()">Проверить результат</button>
+
+</form>
+
+<h4 id="result"></h4>
+
+<script>
+function checkTest() {
+
+let score = 0;
+
+let answers = document.querySelectorAll("input:checked");
+
+answers.forEach(function(answer){
+score += Number(answer.value);
+});
+
+document.getElementById("result").innerText =
+"Ваш результат: " + score + " из 4";
+
+}
+</script>
+
+</body>
+</html>
+
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+}
+
+.game{
+display:grid;
+grid-template-columns:repeat(4,80px);
+gap:10px;
+justify-content:center;
+margin-top:20px;
+}
+
+.card{
+width:80px;
+height:80px;
+background:#FFA500;
+color:white;
+font-size:40px;
+display:flex;
+align-items:center;
+justify-content:center;
+cursor:pointer;
+border-radius:10px;
+}
+
+.hidden{
+background:#FFA500;
+color:transparent;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Найди пары смайликов</h2>
+
+<div class="game" id="game"></div>
+
+<script>
+
+let emojis = ["💐","💐","💞","💞","💌","💌","🤪","🤪"];
+emojis.sort(()=>Math.random()-0.5);
+
+let first = null;
+let second = null;
+let lock = false;
+
+let game = document.getElementById("game");
+
+emojis.forEach((emoji,i)=>{
+let card = document.createElement("div");
+card.className="card hidden";
+card.textContent=emoji;
+
+card.onclick=function(){
+
+if(lock || card===first) return;
+
+card.classList.remove("hidden");
+
+if(!first){
+first=card;
+return;
+}
+
+second=card;
+lock=true;
+
+if(first.textContent===second.textContent){
+first=null;
+second=null;
+lock=false;
+}else{
+setTimeout(()=>{
+first.classList.add("hidden");
+second.classList.add("hidden");
+first=null;
+second=null;
+lock=false;
+},1000);
+}
+
+};
+
+game.appendChild(card);
+});
+
+</script>
+
+</body>
+</html>
+<h2>Наши воспоминания)))</h2>
+ <style>
+.container {
+  display: flex;
+  gap: 10px;
+}
+
+.container img {
+  width: 30%;
+ 
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <img src="17.jpg" alt="Фото 1">
+  <img src="171.jpg" alt="Фото 2">
+  <img src="172.jpg" alt="Фото 3">
+</div> 
+
+ <style>
+ <style>
+.container {
+  display: flex;
+  gap: 50px;
+}
+
+.container img {
+ 
+  
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+   <img src="173.jpg" alt="Фото 1">
+  <img src="174.jpg" alt="Фото 2">
+  <img src="175.jpg" alt="Фото 3">
+</div>
+ <style>

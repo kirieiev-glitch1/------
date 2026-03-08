@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>С 8 марта,Полечка;)</title>
+</head>
+<body>
+	<h2>(Сайт/тест о том как я тебя люблю)</h2>
+	<form id="quiz">
+		
+		<p>1.Насколько сильно я тебя люблю?)</p>
+		<input type="radio" name="q1" value="0">Не очень -_-<br>
+		<input type="radio" name="q1" value="0">Сильно)<br>
+		<input type="radio" name="q1" value="1">ОБОЖААААЮ!!!<br>
+
+		<p>2.Какого числа мы начали встречаться?)</p>
+		<input type="radio" name="q1" value="0">13 июня<br>
+		<input type="radio" name="q1" value="1">7 июня<br>
+		<input type="radio" name="q1" value="0">18 июня<br>
+
+		<p>3.Какого числа мы поцеловались?)</p>
+		<input type="radio" name="q1" value="1">С 13 на 14 июня<br>
+		<input type="radio" name="q1" value="0">Я была пьяная,не помню<br>
+		<input type="radio" name="q1" value="1">ТУХЛЮ ПОРВАУВ!!!<br>
+
+		<p>4.Кто любит больше?)</p>
+		<input type="radio" name="q1" value="0">Я<br>
+		<input type="radio" name="q1" value="0">ТЫ<br>
+		<input type="radio" name="q1" value="1">Поравну)<br>
+
+
+		<button type= "button" onclick="checkTest()">Проверить ответы)))</button>
+	</form>
+	<h3 id="result"></h3>
+	<script>
+	function checkTest(){
+	let score = 0;
+
+	let q1 = document.querySelector('imput[name="q1"]:c heked');
+	let q2 = document.querySelector('imput[name="q2"]:c heked');
+	let q3 = document.querySelector('imput[name="q3"]:c heked');
+    let q4 = document.querySelector('imput[name="q4"]:c heked');
+	
+    if (q1) score += Number {q1.value};
+    if (q2) score += Number {q2.value};
+	if (q3) score += Number {q3.value};
+	if (q4) score += Number {q4.value};
+
+
+	document.getElementByld("result").interHTML = "РЕЗУЛЬТАТ" + score + "из 4"  
+ }
+    </script>
+</body>
+</html>
